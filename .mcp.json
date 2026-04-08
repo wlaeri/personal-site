@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "personal-mcp": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["/Users/williamlaeri/personal-mcp/dist/index.js"]
+    }
+  }
+}
