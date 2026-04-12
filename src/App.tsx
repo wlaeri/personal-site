@@ -11,18 +11,18 @@ function App() {
             className="avatar"
           />
           <div className="intro">
-            <h1>Will Laeri</h1>
-            <p className="title">Engineering Leader</p>
+            <img src="/signature.svg" alt="Will Laeri" className="signature" />
+            <p className="title">Software Architect</p>
             <p className="location">Jupiter, FL</p>
           </div>
         </div>
 
         <section className="bio">
           <p>
-            Software architect building infrastructure for the distributed
+            Building infrastructure for the distributed
             energy grid at <a href="https://www.texturehq.com" target="_blank" rel="noopener noreferrer">Texture</a>.
-            Previously scaled engineering teams across fintech, real estate,
-            and mortgage tech.
+            Scaled engineering teams across fintech, real estate,
+            and mortgage tech. Passionate about building AI systems to solve real-world problems.
           </p>
         </section>
 

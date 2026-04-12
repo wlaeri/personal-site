@@ -31,6 +31,12 @@
   box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
 }
 
+.signature {
+  width: 220px;
+  height: auto;
+  margin-bottom: 0.25rem;
+}
+
 .intro h1 {
   font-size: 1.75rem;
   font-weight: 600;
@@ -126,6 +132,10 @@
   .avatar {
     width: 128px;
     height: 128px;
+  }
+
+  .signature {
+    width: 180px;
   }
 
   .intro h1 {
