@@ -2,5 +2,11 @@
   "framework": "vite",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
-  "installCommand": "npm install"
+  "installCommand": "npm install",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/writing", "destination": "https://blog.willlaeri.com", "permanent": false },
+    { "source": "/writing/:path*", "destination": "https://blog.willlaeri.com/:path*", "permanent": false }
+  ]
 }
