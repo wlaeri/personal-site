@@ -1,5 +1,18 @@
 import { LINKS } from '../config'
 
+const FIT_FOR = [
+  'You have customers, revenue, or funding.',
+  'Operational complexity is outgrowing spreadsheets, a founder-built prototype, or a dev shop nobody internally can evaluate.',
+  'You’re raising in the next 6–9 months, just closed a round, or just signed an enterprise customer whose requirements exceed what you have.',
+  'There’s no technical co-founder, CTO, or VP Eng to own it.',
+]
+
+const FIT_NOT_FOR = [
+  'Idea-stage or pre-revenue founders looking for a cheap MVP.',
+  'Anyone shopping for the lowest-cost dev shop or staff augmentation.',
+  'Anything that conflicts with my work in distributed energy.',
+]
+
 const PROOF = [
   'Designed the roadmap and built the core platform for a housing-stability company that went on to raise a $20M Series A (Aquiline / Flare Capital co-led, June 2026).',
   'Platforms handling 40M+ devices and 2.5M+ daily API requests.',
@@ -12,7 +25,7 @@ export function Home() {
     <>
       <section className="hero wrap" aria-labelledby="page-title">
         <p className="eyebrow">Fractional CTO &amp; Senior Technical Advisor</p>
-        <h1 id="page-title">The business works. Now the technology has to.</h1>
+        <h1 id="page-title">The business works. Does the technology?</h1>
         <p className="lede">
           I help funded, growing companies without a technical co-founder turn a business that works into a platform
           that scales. I design the technology roadmap investors can diligence — then build the core software platform
@@ -46,20 +59,20 @@ export function Home() {
         <div className="fit-grid">
           <div className="fit-card">
             <h3>Who this is for</h3>
-            <p>
-              You have customers, revenue or funding, and operational complexity that’s outgrowing spreadsheets, a
-              founder-built prototype, or a dev shop nobody internally can evaluate. You’re raising in the next 6–9
-              months, just closed a round, or just signed an enterprise customer whose requirements exceed what you have
-              — and there’s no technical co-founder, CTO, or VP Eng to own it.
-            </p>
+            <ul className="fit-list">
+              {FIT_FOR.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
           </div>
           <div className="fit-card fit-card-muted">
             <h3>Who this is not for</h3>
-            <p>
-              Idea-stage or pre-revenue founders looking for a cheap MVP; anyone shopping for the lowest-cost dev shop
-              or staff augmentation; and anything that conflicts with my work in distributed energy. If
-              that’s you, I’ll happily point you somewhere better.
-            </p>
+            <ul className="fit-list fit-list-not">
+              {FIT_NOT_FOR.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+            <p className="fit-note">If that’s you, I’ll happily point you somewhere better.</p>
           </div>
         </div>
       </section>
