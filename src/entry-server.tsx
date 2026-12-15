@@ -30,6 +30,7 @@ const PERSON_SCHEMA = {
   jobTitle: 'Fractional CTO & Principal Software Architect',
   url: SITE_URL,
   image: `${SITE_URL}/og-image.jpg`,
+  knowsAbout: ['Software architecture', 'AI-native systems', 'Technology roadmaps', 'Engineering leadership'],
   sameAs: [LINKS.linkedin, LINKS.github],
   address: {
     '@type': 'PostalAddress',

@@ -11,7 +11,7 @@ export function Home() {
   return (
     <>
       <section className="hero wrap" aria-labelledby="page-title">
-        <p className="eyebrow">Will Laeri LLC · Fractional CTO &amp; Senior Technical Advisor</p>
+        <p className="eyebrow">Fractional CTO &amp; Senior Technical Advisor</p>
         <h1 id="page-title">The business works. Now the technology has to.</h1>
         <p className="lede">
           I help funded, growing companies without a technical co-founder turn a business that works into a platform
@@ -57,7 +57,7 @@ export function Home() {
             <h3>Who this is not for</h3>
             <p>
               Idea-stage or pre-revenue founders looking for a cheap MVP; anyone shopping for the lowest-cost dev shop
-              or staff augmentation; nonprofits; and anything that conflicts with my work in distributed energy. If
+              or staff augmentation; and anything that conflicts with my work in distributed energy. If
               that’s you, I’ll happily point you somewhere better.
             </p>
           </div>
@@ -109,9 +109,9 @@ export function Home() {
           />
           <div>
             <p>
-              I’m William E. Laeri — Will — a software architect and engineering leader in Jupiter, Florida. I’ve scaled
-              engineering teams across fintech, real estate, and mortgage tech, and I build with TypeScript, AWS,
-              GraphQL Federation, and Cloudflare Workers. I write occasionally at{' '}
+              I’m Will — a software architect and engineering leader in Jupiter, Florida. I’ve scaled engineering teams
+              across fintech, real estate, and mortgage tech, and I design and build AI-native systems. I apply
+              time-honored engineering tools and best practices to solve business problems. I write occasionally at{' '}
               <a href={LINKS.blog}>blog.willlaeri.com</a>.
             </p>
             <img className="signature" src="/signature.svg" alt="" aria-hidden="true" width={200} height={46} />
