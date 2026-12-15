@@ -59,7 +59,7 @@ export function Layout({ current, children }: { current: string; children: React
               <a href={LINKS.resume}>Resume (PDF)</a>
             </li>
           </ul>
-          <p className="footer-meta">© {new Date().getFullYear()} Will Laeri · Jupiter, Florida</p>
+          <p className="footer-meta">© {new Date().getFullYear()} Will Laeri LLC · Jupiter, Florida</p>
         </div>
       </footer>
     </>

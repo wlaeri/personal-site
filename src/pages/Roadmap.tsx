@@ -63,7 +63,7 @@ export function Roadmap() {
         <p className="body-lg">
           This is for you if: you’ve raised seed/Series A in the last year or raise in the next 6–9 months (or you’re
           profitable at roughly $1–10M revenue); you’re 5–75 people with a software team of 0–5; and software is becoming
-          the core of the operation. It’s not for pre-revenue ideas, cheapest-quote shopping, or nonprofits.
+          the core of the operation. It’s not for pre-revenue ideas or cheapest-quote shopping.
         </p>
       </section>
 
